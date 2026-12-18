@@ -80,17 +80,28 @@ The EDA script produced these charts:
 - Balance versus Mobile Banking ownership
 - Transaction frequency versus Mobile Banking ownership
 
-### Add your actual EDA screenshots
+### EDA screenshots
 
-Upload chart images to `docs/eda/` in your GitHub repository, then uncomment the relevant lines below.
+## Customer segments
+<img width="1029" height="519" alt="image" src="https://github.com/user-attachments/assets/10919764-6552-45e9-b3c1-9a1df3d258ec" />
 
-<!-- ![Customer segments](docs/eda/customer_segments.png) -->
-<!-- ![Account balance distribution](docs/eda/account_balance_distribution.png) -->
-<!-- ![Transaction types](docs/eda/transaction_types.png) -->
-<!-- ![Product ownership](docs/eda/product_ownership.png) -->
-<!-- ![Mobile Banking by segment](docs/eda/mobile_banking_by_segment.png) -->
-<!-- ![Balance versus Mobile Banking](docs/eda/balance_vs_mobile_banking.png) -->
-<!-- ![Transactions versus Mobile Banking](docs/eda/transactions_vs_mobile_banking.png) -->
+## Account balance distribution
+<img width="1010" height="509" alt="image" src="https://github.com/user-attachments/assets/286d9885-5f88-4382-82ac-c73b0f253674" />
+
+## Transaction types
+<img width="1035" height="523" alt="image" src="https://github.com/user-attachments/assets/dadf6336-9f71-4df7-897b-6b959be36093" />
+
+## Product ownership
+<img width="1032" height="508" alt="image" src="https://github.com/user-attachments/assets/63979512-b377-4bcf-8511-6dc75e6afedf" />
+
+## Mobile Banking by segment
+<img width="955" height="514" alt="image" src="https://github.com/user-attachments/assets/b6b4cde5-dcf9-43b1-b226-ddde4d5a8a28" />
+
+## Balance versus Mobile Banking
+<img width="881" height="511" alt="image" src="https://github.com/user-attachments/assets/ad119516-0e37-416a-a4c6-a885e7137ea9" />
+
+## Transactions versus Mobile Banking
+<img width="839" height="512" alt="image" src="https://github.com/user-attachments/assets/f14783ce-a1e8-41d7-93a3-105e30f55413" />
 
 ## 💡 What I learned
 
