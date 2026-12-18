@@ -16,6 +16,31 @@ The goal is not just to produce charts. It is to turn raw records into clear bus
 
 All data is simulated for learning and portfolio demonstration. Any patterns reflect this synthetic dataset and must not be interpreted as findings about real bank customers.
 
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|------------|---------|
+| Python 3.12 | Primary programming language for data analysis |
+| Pandas | Data cleaning, manipulation, aggregation, and exploratory analysis |
+| NumPy | Numerical computations and statistical operations |
+| Matplotlib | Data visualization and statistical charts |
+| Seaborn | Statistical visualization and distribution analysis |
+| CSV | Storage of synthetic banking datasets |
+| Visual Studio Code | Development environment |
+| Git | Version control |
+| GitHub | Source code management and project documentation |
+
+### 🔍 Key Technical Skills Demonstrated
+
+- **Data Cleaning:** Handling missing values, duplicates, and data inconsistencies.
+- **Data Manipulation:** Filtering, grouping, joining, and aggregating banking datasets using Pandas.
+- **Exploratory Data Analysis:** Investigating customer demographics, account balances, transaction patterns, and product adoption.
+- **Statistical Analysis:** Descriptive statistics, percentiles, distributions, and outlier identification.
+- **Data Visualization:** Creating charts to communicate customer behavior and banking trends.
+- **Feature Exploration:** Identifying potential predictors for banking product propensity models.
+- **Business Analytics:** Translating banking data into meaningful business questions and analytical insights.
+
+
 ## 🚀 Why I explored the data first
 
 Before building a model to predict which banking products customers might adopt, I wanted to understand the customer portfolio, account balances, transaction patterns, and existing product relationships.
